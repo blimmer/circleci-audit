@@ -1,5 +1,8 @@
 # circleci-audit
 
+> **This project is no longer maintained.** It was built for the January 2023 CircleCI security incident. It only flags
+> secrets created before January 5, 2023.
+
 This is a simple tool that helps audit CircleCI context environment variables need to be rotated in response
 to the [January 4, 2023 security incident](https://circleci.com/blog/january-4-2023-security-alert/).
 
